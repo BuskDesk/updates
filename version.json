@@ -1,9 +1,9 @@
 {
- "version": "1.0.15",
- "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.15-3090ecce.exe",
- "size": 22985782,
- "sha256": "3090ecce346b72acf0db1e0a0e16659f1c9cb234ed02eb11f807024e1eb0d77f",
+ "version": "1.0.16",
+ "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.16-329de992.exe",
+ "size": 22990953,
+ "sha256": "329de992e48655b06dbffd6e08736a508296919460543c1607bac9d45c573e21",
  "important": false,
- "notes": "What is new in an update now shows point by point.\nThe update message in the laptop window is easier to see.",
- "sig": "w72UpeRGYEkgbCf/9Wwy3NNO+dQaIPKFjvVNhGasrIJmVwmCJv2nISxdzzmKcMUMrrGiFRxlhYzxRelnhwErBw=="
+ "notes": "The laptop window now shows the Busk Desk version at the top.",
+ "sig": "ZfXArx1ubj/4C+JWIjEPdrcOdwc1tym+OrLsqgq7Rq8q6ViwX3PQsurkZC/AFltlGxNBajaw5uVDmUgXvPedAw=="
 }
