@@ -1,0 +1,9 @@
+{
+  "version": "1.2.1",
+  "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/clip-tally/ClipTally-1.2.1.exe",
+  "size": 113664,
+  "sha256": "5397c8af51f6a48cf8ea334a92165a3586721676ab61c83987ff7165a9341e0d",
+  "important": false,
+  "notes": "Clip Tally now updates itself.\n- Update now / Later when a new version is ready\n- Check for updates in the tray menu\n- Frames fit each clip exactly, picture and name label\n- The tray menu stays open while frames are on screen",
+  "signature": "vO3DYNRPiUjOeyomoa0dOGpu+MXR3fzrPWcT4j28NtYyNBFOu0d7LbHvZWg2RfXo2k3jh+LjZDziJFrLR3jk8ywGglMyTvitHPtlUMN7xjAxn5al2KE0nKTYt+7iScay6zM8SaEZ/L/oOfWt++tqNJkRI/2UtYn66d+GvwhOswPfYyMxunGVjno60ywpjbaPVrCobPKk21RRW7/8SmWREkg985GY8SekcwAj/6eLUBTqvQe9eDQoHEEoRsaSLdwiyGqlF+3I1r3oLUWAakRmgmGkvA+THYCsdmP7lXRScuWY8Hk0tmGbeZXoZbGCiDBRWLa1Ydlqzl+T0lJ/rwuIpg=="
+}
