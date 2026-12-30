@@ -1,9 +1,9 @@
 {
- "version": "1.0.16",
- "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.16-329de992.exe",
- "size": 22990953,
- "sha256": "329de992e48655b06dbffd6e08736a508296919460543c1607bac9d45c573e21",
+ "version": "1.0.17",
+ "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.17-f157e024.exe",
+ "size": 22987557,
+ "sha256": "f157e0245cfca92fafb35e20c9cbc87c20b0963c8885445a31d3cf16ef8b1e20",
  "important": false,
- "notes": "The laptop window now shows the Busk Desk version at the top.",
- "sig": "ZfXArx1ubj/4C+JWIjEPdrcOdwc1tym+OrLsqgq7Rq8q6ViwX3PQsurkZC/AFltlGxNBajaw5uVDmUgXvPedAw=="
+ "notes": "The QR code now always shows the Wi-Fi or hotspot address for the phone, never the lighting network address.",
+ "sig": "JHqffXGIJvlJdpYbvWMpVIyIWWHRF1TxFA+eN3Z+tuRYV78Uq2RL4cxUbjOgHv2gcM2ba5MaRh96sWihMqcmBw=="
 }
