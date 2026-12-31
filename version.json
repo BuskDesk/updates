@@ -1,9 +1,9 @@
 {
- "version": "1.0.17",
- "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.17-f157e024.exe",
- "size": 22987557,
- "sha256": "f157e0245cfca92fafb35e20c9cbc87c20b0963c8885445a31d3cf16ef8b1e20",
+ "version": "1.0.18",
+ "url": "https://raw.githubusercontent.com/BuskDesk/updates/main/setup/Busk-Desk-Setup-1.0.18-bce42e62.exe",
+ "size": 22985032,
+ "sha256": "bce42e62943e75f7c6b9cf8eaaa6ed8f02ce0537d32dd33726623da198f26002",
  "important": false,
- "notes": "The QR code now always shows the Wi-Fi or hotspot address for the phone, never the lighting network address.",
- "sig": "JHqffXGIJvlJdpYbvWMpVIyIWWHRF1TxFA+eN3Z+tuRYV78Uq2RL4cxUbjOgHv2gcM2ba5MaRh96sWihMqcmBw=="
+ "notes": "Connections are tidier: rarely used settings are under Advanced.\nClearer manual: show network, grandMA Web Remote user (capital letters count) and grandMA3.\nClearer Web Remote messages on the pad.",
+ "sig": "VYd5mYRZM6edWl7ufengb1VQ2HbdxXYB8JpNyRzVsF5GltzIu8/a/YdIVPek4GeWcYP3hST1XNApoHhSh/M+DA=="
 }
